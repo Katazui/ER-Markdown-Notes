@@ -1,0 +1,9 @@
+{
+  "id": "com.example.markdown-notes",
+  "name": "Markdown Notes",
+  "version": "1.0.0",
+  "description": "Markdown notes: read on G2 HUD, edit on phone (IndexedDB).",
+  "entry": "index.html",
+  "author": "Katazui",
+  "license": "MIT"
+}
